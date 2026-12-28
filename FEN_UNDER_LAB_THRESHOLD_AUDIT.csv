@@ -1,0 +1,6 @@
+threshold,development_n,development_under_rate,holdout_n,holdout_under_rate
+8,154,0.526,59,0.424
+12,78,0.551,37,0.514
+16,25,0.56,9,0.556
+20,22,0.545,5,0.6
+24,9,0.778,1,0.0

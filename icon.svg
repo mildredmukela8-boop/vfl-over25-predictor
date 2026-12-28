@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#0a1a10"/>
+<circle cx="256" cy="256" r="190" fill="#123b23" stroke="#22c55e" stroke-width="18"/>
+<path d="M256 105l48 35-18 57h-60l-18-57zM111 224l58-34 48 35-18 57h-60zM295 225l48-35 58 34-28 58h-60zM173 344l58-34 48 35-18 57h-60zM299 344l58-34 28 58-58 34z" fill="#22c55e" opacity=".95"/>
+<text x="256" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-size="88" font-weight="900" fill="#e7f8ed">FEN</text>
+</svg>

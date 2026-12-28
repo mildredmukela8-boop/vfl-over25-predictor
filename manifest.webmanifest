@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "HARD LIFE SIMS \u2014 FEN VFL Predictor",
+  "short_name": "FEN Predictor",
+  "description": "FEN v26.2 independent non-market Over 2.5 VFL predictor with active Under-streak loss prevention.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a1a10",
+  "theme_color": "#0a1a10",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
